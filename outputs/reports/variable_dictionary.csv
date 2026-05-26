@@ -1,0 +1,65 @@
+variable,financial_name,category
+Attr1,Net profit / total assets,Rentabilite
+Attr2,Total liabilities / total assets,Endettement
+Attr3,Working capital / total assets,Liquidite
+Attr4,Current assets / short-term liabilities,Liquidite
+Attr5,Cash + securities + receivables - short-term liabilities / operating costs,Liquidite
+Attr6,Retained earnings / total assets,Rentabilite
+Attr7,EBIT / total assets,Rentabilite
+Attr8,Book value of equity / total liabilities,Solvabilite
+Attr9,Sales / total assets,Rotation des actifs
+Attr10,Equity / total assets,Solvabilite
+Attr11,Gross profit + extraordinary items + financial expenses / total assets,Rentabilite
+Attr12,Gross profit / short-term liabilities,Solvabilite
+Attr13,Gross profit + depreciation / sales,Marge
+Attr14,Gross profit + interest / total assets,Rentabilite
+Attr15,Total liabilities * 365 / gross profit + depreciation,Endettement
+Attr16,Gross profit + depreciation / total liabilities,Solvabilite
+Attr17,Total assets / total liabilities,Solvabilite
+Attr18,Gross profit / total assets,Rentabilite
+Attr19,Gross profit / sales,Marge
+Attr20,Inventory * 365 / sales,Rotation
+Attr21,Sales current year / sales previous year,Croissance
+Attr22,Operating profit / total assets,Rentabilite
+Attr23,Net profit / sales,Marge
+Attr24,Gross profit in 3 years / total assets,Rentabilite
+Attr25,Equity - share capital / total assets,Solvabilite
+Attr26,Net profit + depreciation / total liabilities,Solvabilite
+Attr27,Operating profit / financial expenses,Couverture des charges
+Attr28,Working capital / fixed assets,Liquidite
+Attr29,Logarithm of total assets,Taille
+Attr30,Total liabilities - cash / sales,Endettement
+Attr31,Gross profit + interest / sales,Marge
+Attr32,Current liabilities * 365 / cost of products sold,Endettement court terme
+Attr33,Operating expenses / short-term liabilities,Liquidite
+Attr34,Operating expenses / total liabilities,Endettement
+Attr35,Profit on sales / total assets,Rentabilite
+Attr36,Total sales / total assets,Rotation des actifs
+Attr37,Current assets - inventories / long-term liabilities,Liquidite
+Attr38,Constant capital / total assets,Solvabilite
+Attr39,Profit on sales / sales,Marge
+Attr40,Current assets - inventory - receivables / short-term liabilities,Liquidite stricte
+Attr41,Total liabilities / operating cash-flow monthly estimate,Endettement
+Attr42,Operating profit / sales,Marge operationnelle
+Attr43,Receivables turnover + inventory turnover in days,Rotation
+Attr44,Receivables * 365 / sales,Rotation clients
+Attr45,Net profit / inventory,Rentabilite stock
+Attr46,Current assets - inventory / short-term liabilities,Liquidite
+Attr47,Inventory * 365 / cost of products sold,Rotation stock
+Attr48,EBITDA / total assets,Rentabilite
+Attr49,EBITDA / sales,Marge
+Attr50,Current assets / total liabilities,Liquidite
+Attr51,Short-term liabilities / total assets,Endettement court terme
+Attr52,Short-term liabilities * 365 / cost of products sold,Endettement court terme
+Attr53,Equity / fixed assets,Solvabilite
+Attr54,Constant capital / fixed assets,Solvabilite
+Attr55,Working capital,Liquidite
+Attr56,Sales - cost of products sold / sales,Marge brute
+Attr57,Current assets - inventory - short-term liabilities / profit proxy,Liquidite
+Attr58,Total costs / total sales,Marge
+Attr59,Long-term liabilities / equity,Endettement long terme
+Attr60,Sales / inventory,Rotation stock
+Attr61,Sales / receivables,Rotation clients
+Attr62,Short-term liabilities * 365 / sales,Endettement court terme
+Attr63,Sales / short-term liabilities,Liquidite
+Attr64,Sales / fixed assets,Rotation des actifs
